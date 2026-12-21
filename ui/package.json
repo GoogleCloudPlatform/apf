@@ -28,7 +28,7 @@
     "class-variance-authority": "^0.7.0",
     "clsx": "^2.1.1",
     "elkjs": "^0.11.1",
-    "firebase": "^12.15.0",
+    "firebase": "^13.5.1",
     "lucide-react": "^0.436.0",
     "mermaid": "^12.3.0",
     "next": "16.4.1",
